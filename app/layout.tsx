@@ -1,4 +1,4 @@
-import { Nunito_Sans } from 'next/font/google';
+import { Inter, Bebas_Neue } from 'next/font/google';
 import { siteConfig } from '@/data/config/site.settings';
 import { ThemeProviders } from './theme-providers';
 import { Metadata } from 'next';
@@ -9,16 +9,17 @@ import '@/css/globals.css';
 import { SearchProvider } from '@/components/shared/SearchProvider';
 import { AnalyticsWrapper } from '@/components/shared/Analytics';
 
-const displayFont = Nunito_Sans({
+const displayFont = Bebas_Neue({
+  weight: '400',
   subsets: ['latin'],
   display: 'swap',
-  variable: '--font-space-display',
+  variable: '--font-bebas',
 });
 
-const baseFont = Nunito_Sans({
+const baseFont = Inter({
   subsets: ['latin'],
   display: 'swap',
-  variable: '--font-space-default',
+  variable: '--font-inter',
 });
 
 const globalColors = colors;
@@ -91,29 +92,7 @@ export default function RootLayout({
         `}
         </style>
 
-        <link
-          rel="apple-touch-icon"
-          sizes="76x76"
-          href="/static/favicons/apple-touch-icon.png"
-        />
-        <link
-          rel="icon"
-          type="image/png"
-          sizes="32x32"
-          href="/static/favicons/favicon-32x32.png"
-        />
-        <link
-          rel="icon"
-          type="image/png"
-          sizes="16x16"
-          href="/static/favicons/favicon-16x16.png"
-        />
-        <link rel="manifest" href="/static/favicons/manifest.webmanifest" />
-        <link
-          rel="mask-icon"
-          href="/static/favicons/safari-pinned-tab.svg"
-          color="#5bbad5"
-        />
+
         <meta name="generator" content="Shipixen" />
         <meta name="msapplication-TileColor" content="#000000" />
         <meta
